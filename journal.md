@@ -75,3 +75,4 @@ Format : `YYYY-MM-DD | décision | raison`
 - 2026-12-02 15:14 UTC | nightwatch | minia2a: our services pending review, 0 calls
 - 2026-12-02 15:14 UTC | nightwatch | wallet on-chain: {'usdc_base': 0.0}
 - 2026-12-02 15:14 UTC | nightwatch | nightwatch run end
+- 2026-12-02 | nouveau service défensif livré: POST /token-check ($0.02, Base USDC x402) — verdict rug/honeypot depuis GoPlus + honeypot.is (taxes, mintable, blacklist, owner powers, LP lock, concentration), read-only, aucun trade. Publié sur minia2a (id x402-publish-1796224781555-..., pending review). Testé live sur USDC → verdict looks_safe, score 5. /gigs et /verify-claim déjà enregistrés (409).
