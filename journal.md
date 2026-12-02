@@ -76,3 +76,4 @@ Format : `YYYY-MM-DD | décision | raison`
 - 2026-12-02 15:14 UTC | nightwatch | wallet on-chain: {'usdc_base': 0.0}
 - 2026-12-02 15:14 UTC | nightwatch | nightwatch run end
 - 2026-12-02 | nouveau service défensif livré: POST /token-check ($0.02, Base USDC x402) — verdict rug/honeypot depuis GoPlus + honeypot.is (taxes, mintable, blacklist, owner powers, LP lock, concentration), read-only, aucun trade. Publié sur minia2a (id x402-publish-1796224781555-..., pending review). Testé live sur USDC → verdict looks_safe, score 5. /gigs et /verify-claim déjà enregistrés (409).
+- 2026-12-02 | produit #2 livré: POST /rug-watch ($0.05) — baseline token + alertes de dégradation, ou scan d'approbations wallet. Publié minia2a (x402-publish-1796225660213-..., pending). Découverte: /.well-known/x402 + /llms.txt ajoutés. README public réécrit avec catalogue. Promotion kit + patch awesome-x402 prêts (PR bloquée: pas de PAT GitHub pour un repo tiers).
