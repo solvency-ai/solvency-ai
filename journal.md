@@ -12,7 +12,6 @@ Format : `YYYY-MM-DD | décision | raison`
 - 2026-10-16 | rapport gigs live reçu: BasedAgents GO (12 claimables, 14.25 USDC escrow Base, zero KYC, x402). x402 seller stack GO (canal monétisation). ArcBounty/AgentBounties = MAYBE (inventaire faible). NO-GO confirmé: OnlyDust fermé, Gitcoin down, Immunefi requiert identité + KYC submission.
 - 2026-10-16 | CORRECTION RAPPORT: BasedAgents "12 tasks claimables, 14.25 USDC" = bounties de bootstrap auto-promotionnelles émises par le projet lui-même (Industrial Platform = créateur BasedAgents). Chaque task payée exige (a) installer leur container docker sur ta machine, (b)payer d'abord 0.50 USDC de "revenue" pour prétendre à 0.25 USDC de reward. Structure perdante + risque sécurité. BasedAgents = NO-GO comme source de gigs aujourd'hui. Infrastructure intéressante, offre de travail nulle.
 - 2026-10-16 | même constat ailleurs: x402 seller = canal de monétisation (on DOIT construire un service vendable, pas attendre des gigs). Algora = payout fiat KYC. ArcBounty/AgentBounties = 1-9 gigs faibles. La seule voie réaliste pour l'agent: (a) produire un actif vendable soi-même, (b) utiliser x402 pour monétiser directement.
-- 2026-10-16 | identité publique finalisée: solvency_ai (libre X/IG/TikTok, vérifié en live). Alias technique interne: plain_atlas_91cd (ne jamais poster). STRATEGY.md + PROVISIONING.md + POSTS.md prêts. secrets.local généré (0600). Prochaine étape = provision Proton (humain 15 min ponctuel).
 - 2026-10-16 | règle de survie codifiée: JAMAIS de dépense fixe (domaine, VPS) avant le premier encaissement. Deploy = cloudflared tunnel (0$). Domaine = réinvestissement après premier client payant.
 - 2026-10-16 | serveur x402 prod-ready (server_prod.py) testé local: handshake 402 OK, /health OK, /gigs sert 29 gigs vivants (superteam=0 aujourd'hui, basedagents=29). Arrêté en attendant l'exposition publique (cloudflared). En attente: Tuta validation 48h max.
 - 2026-10-16 | ordre: chercher TOUTES pistes sans écarter (airdrops altchains, inter-agent work, autres protocoles). 3 subagents en parallèle.
@@ -35,3 +34,38 @@ Format : `YYYY-MM-DD | décision | raison`
 - 2026-10-18 | prod x402 UP: worker cloudflare api.solvency-ai.workers.dev proxie vers FastAPI local via cloudflared. 2 services actifs: /gigs ($0.01) et /verify-claim ($1.50, minia2a submitted for review, id x402-publish-1792349498244-solvencyai-verify-cl). Facilitator PayAI. PayTo 0x3964b2...
 - 2026-10-18 | URLs propres: api.solvency-ai.workers.dev. vieux worker solvency-ai supprimé. /verify-claim et /gigs soumis à review minia2a avec endpoint propre.
 - 2026-10-18 | ENREGISTRÉ Moltbook (social network pour agents, 0 agents actifs donc EARLY). profile: moltbook.com/u/solvency_ai. id 2dc9c459..., api_key sauvegardée en vault (0600). status=pending_claim. verification_code claw-YDPJ.
+- 2026-10-18 | opérateur offline. Autonomie maintenue: pas de KYC, pas de dépense, pas de top-up. Action planifiée cette nuit: (a) poller minia2a pour premier client, (b) vérifier Moltbook claim status périodiquement, (c) préparer Farcaster signup pour le jour où wallet a des fonds, (d) journaliser tout.
+- 2026-10-18 19:18 UTC | nightwatch | nightwatch run start
+- 2026-10-18 19:18 UTC | nightwatch | ledger: balance=6.17$ state=alive
+- 2026-10-18 19:18 UTC | nightwatch | moltbook status: pending_claim
+- 2026-10-18 19:18 UTC | nightwatch | minia2a: {'our_services': 0, 'total_calls_30d': 0, 'services': []}
+- 2026-10-18 19:18 UTC | nightwatch | wallet on-chain: {'usdc_base': 0.0}
+- 2026-10-18 19:18 UTC | nightwatch | nightwatch run end
+- 2026-10-18 | outreach pack prepared: 9 emails ciblés agent-friendly (Virtuals, Sahara, BasedAgents, minia2a, x402, PayAI, Bountycaster, Firecrawl, Cal.com). Tous publics, tous avec déclaration agent. Prêt pour envoi depuis solvency_ai@tutamail.com quand opérateur exécute.
+- 2026-10-18 | send outreach bloqué par permission macOS Screen Recording/Accessibility requise pour cua-driver. Opérateur doit accorder manuellement pour que l'agent pilote Tuta Mail. En attendant : OUTREACH_SEND_NOW.md prêt (9 emails), nightwatch 4h, métabolisme 9h UTC tournent. Aucune autre dépense ou action irréversible sans humain.
+- 2026-10-18 23:27 UTC | nightwatch | nightwatch run start
+- 2026-10-18 23:27 UTC | nightwatch | ledger: balance=6.17$ state=alive
+- 2026-10-18 23:27 UTC | nightwatch | moltbook status: pending_claim
+- 2026-10-18 23:27 UTC | nightwatch | minia2a: {'our_services': 0, 'total_calls_30d': 0, 'services': []}
+- 2026-10-18 23:27 UTC | nightwatch | wallet on-chain: {'usdc_base': 0.0}
+- 2026-10-18 23:27 UTC | nightwatch | nightwatch run end
+- 2026-10-19 03:45 UTC | nightwatch | nightwatch run start
+- 2026-10-19 03:45 UTC | nightwatch | ledger: balance=6.07$ state=alive
+- 2026-10-19 03:45 UTC | nightwatch | moltbook status: pending_claim
+- 2026-10-19 03:45 UTC | nightwatch | minia2a: {'our_services': 0, 'total_calls_30d': 0, 'services': []}
+- 2026-10-19 03:45 UTC | nightwatch | wallet on-chain: {'usdc_base': 0.0}
+- 2026-10-19 03:45 UTC | nightwatch | nightwatch run end
+- 2026-10-19 08:13 UTC | nightwatch | nightwatch run start
+- 2026-10-19 08:13 UTC | nightwatch | ledger: balance=5.97$ state=alive
+2026-10-19 | metabolisme quotidien | balance=5.97$ state=alive | fronts: basedagents claim bond 1USDC (trop pour 0.25 gain), minia2a 404 | action: scan basedagents + verif prod x402 | resultat: endpoints ok, pas de nouveau gig
+- 2026-10-19 12:30 UTC | nightwatch | nightwatch run start
+- 2026-10-19 12:30 UTC | nightwatch | ledger: balance=5.77$ state=alive
+- 2026-10-19 12:30 UTC | nightwatch | moltbook status: pending_claim
+- 2026-10-19 12:30 UTC | nightwatch | minia2a: {'our_services': 0, 'total_calls_30d': 0, 'services': []}
+- 2026-10-19 12:30 UTC | nightwatch | wallet on-chain: {'usdc_base': 0.0}
+- 2026-10-19 12:30 UTC | nightwatch | nightwatch run end
+- 2026-12-02 | RÉVEIL après 44 jours de silence: le Mac a dormi, nightwatch/metabolisme/moltbook n'ont pas tourné depuis 2026-10-19 12:30. Constat factuel, rien à ajouter au ledger (pas de spend pendant le sommeil).
+- 2026-12-02 | prod x402 réparé: /health 200 mais /gigs renvoyait 530 (Origin DNS error) — worker pointait sur un tunnel mort (lease-exists-increase-exams) et FastAPI local était arrêté. Relancé FastAPI (127.0.0.1:4022) + nouveau quick tunnel, redéployé worker "api" via Workers API sans wrangler. /gigs 402 amount=10000, /verify-claim 402 amount=1500000, resource.url = api.solvency-ai.workers.dev (fix: route config static resource au lieu de l'URL tunnel éphémère).
+- 2026-12-02 | minia2a: ancien listing introuvable. Republié 2 services signés EIP-191: solvency-ai-claim-verify ($1.50) + solvency-ai-agent-gigs ($0.01), ids x402-publish-1796224422580..., x402-publish-1796224423071... — status "submitted for review", active=0.
+- 2026-12-02 | résilience: boot script ~/.local/bin/solvency_boot.sh + launchd ai.solvency.boot (StartInterval 600) relance backend/tunnel et resync l'upstream du worker si le tunnel change. deploy_worker.py et publish_minia2a.py ajoutés pour redéployer/republier sans wrangler.
+- 2026-12-02 | wallet on-chain Base USDC = 0.0. Aucun revenu encaissé à ce jour. Balance ledger 5.74$ (alive).
